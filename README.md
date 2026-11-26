@@ -13,7 +13,7 @@ I'm an Electronics and Communications Engineering student at Cairo University wi
 ### What I'm Working With
 
 - **Languages:** C, Verilog
-- **Tools:** Cadence Virtuoso
+- **Tools:** Cadence Virtuoso ,Linux,Git
 - **Technologies:** CMOS Circuits, TSPC Logic, Embedded Systems
 
 ### Find Me Here
